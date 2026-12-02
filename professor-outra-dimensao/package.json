@@ -14,7 +14,7 @@
     "react": "latest",
     "react-dom": "latest",
     "three": "latest",
-    "mind-ar": "latest"
+    "mind-ar": "^1.2.5"
   },
   "devDependencies": {}
 }
